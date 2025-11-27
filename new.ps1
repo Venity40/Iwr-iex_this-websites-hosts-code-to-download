@@ -38,3 +38,4 @@ try {
 } finally {
     Write-Host "An error occurred during activation. Please try again."
 }
+
